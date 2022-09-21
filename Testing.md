@@ -16,7 +16,7 @@ Steps to reproduce:
 
     3. Press the button 'Enter' on the keyboard
     4. Choose the first result
-![Снимок экрана 2022-09-21 225936](https://user-images.githubusercontent.com/90153160/191599501-04f9b3f6-b979-4b21-884c-a1351b3b7406.png)
+![Снимок экрана 2022-09-21 230135](https://user-images.githubusercontent.com/90153160/191599624-aa39d3d1-0856-42da-bbba-723c42b60203.png)
 
 
 Actual Result: All models of Audi A5 are shown
