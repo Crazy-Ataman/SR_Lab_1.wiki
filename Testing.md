@@ -23,19 +23,21 @@ Actual Result: All models of Audi A5 are shown
 
 Expected Result: All models of Audi A5 are shown
 ![изображение](https://user-images.githubusercontent.com/90153160/191598705-9817679a-2430-480c-9b02-3b172a403473.png)
-## Show all models of Audi A5
+## Show all RS models
 Precondition:
 
     1. Follow the link https://www.audi.by/by/web/ru.html
 
 Steps to reproduce:
 
-    1. Click on the magnifying glass in the upper right side of the screen
-    2. Write A5
-    3. Press the button 'Enter' on the keyboard
-    4. Choose the first result
+    1. Click on the inscription "Модельный ряд" at the top
+![Снимок экрана 2022-09-21 230853](https://user-images.githubusercontent.com/90153160/191600667-3b0b7e1a-e092-47f8-b087-a6b00effcef5.png)
 
-Actual Result: All models of Audi A5 are shown
+    2. Choose the inscription "RS"
+![Снимок экрана 2022-09-21 231030](https://user-images.githubusercontent.com/90153160/191600918-1548710b-6204-4cda-83ce-61dfe4daba0f.png)
 
-Expected Result: All models of Audi A5 are shown
+Actual Result: Show all RS models
+
+Expected Result: Show all RS models
+![изображение](https://user-images.githubusercontent.com/90153160/191601067-18c79907-4df1-4fe4-bd15-ca8a74f86301.png)
 
