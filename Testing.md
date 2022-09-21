@@ -39,5 +39,6 @@ Steps to reproduce:
 Actual Result: Show all RS models
 
 Expected Result: Show all RS models
-![изображение](https://user-images.githubusercontent.com/90153160/191601067-18c79907-4df1-4fe4-bd15-ca8a74f86301.png)
+![изображение](https://user-images.githubusercontent.com/90153160/191601261-f196793b-a2bf-4250-9987-3f0752478b3c.png)
+
 
