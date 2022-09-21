@@ -16,3 +16,5 @@ Steps to reproduce:
 Actual Result: All models of Audi A5 are shown
 
 Expected Result: All models of Audi A5 are shown
+![изображение](https://user-images.githubusercontent.com/90153160/191598705-9817679a-2430-480c-9b02-3b172a403473.png)
+
