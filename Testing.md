@@ -9,6 +9,8 @@ Precondition:
 Steps to reproduce:
 
     1. Click on the magnifying glass in the upper right side of the screen
+![Снимок экрана 2022-09-21 225936](https://user-images.githubusercontent.com/90153160/191599173-eb4159bf-4612-4eb1-a7b3-6a38910fd83c.png)
+
     2. Write A5
     3. Press the button 'Enter' on the keyboard
     4. Choose the first result
