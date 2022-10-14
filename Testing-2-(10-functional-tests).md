@@ -163,12 +163,14 @@ Steps to reproduce:
   1.  Click on the magnifying glass in the upper right side of the screen
   2.  Write
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Test Case#  | Description | Expected Results |
+| ----------- | ----------- | ---------------- |
+| 1           | A3          | A3 models shown  |
+| 2           | Q7          | Q7 models shown  |
+| 3           | RS          | RS models shown  |
+| 4           | Страховая   | Страховая shown  |
 
-Actual Result:  are shown
+Actual Result: All things are shown
 
-Expected Result:  are shown
+Expected Result: All things are shown
 
