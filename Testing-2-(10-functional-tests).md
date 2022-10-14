@@ -93,37 +93,37 @@ Actual Result: Сatalog of additional equipment are shown
 
 Expected Result: Сatalog of additional equipment are shown
 
-## 
+## Show catalog of special offers
 Precondition:
 
   1. Follow the link https://www.audi.by/by/web/ru.html
 
 Steps to reproduce:
 
-  1.  
-  2.  
-  3.  
+  1.  Click on the inscription "Покупателям" at the top
+  2.  Choose the inscription "Специальные предложения"
+  3.  Choose the inscription "Подробнее"
 
-Actual Result:  are shown
+Actual Result: Special offers are shown
 
-Expected Result:  are shown
+Expected Result: Special offers are shown
 
-## 
+## Show catalog of client department
 Precondition:
 
   1. Follow the link https://www.audi.by/by/web/ru.html
 
 Steps to reproduce:
 
-  1.  
-  2.  
-  3.  
+  1.  Click on the inscription "Мир Audi" at the top
+  2.  Choose the inscription "Наша команда"
+  3.  Choose the inscription "Клиентский отдел"
 
-Actual Result:  are shown
+Actual Result: Client department are shown
 
-Expected Result:  are shown
+Expected Result: Client department are shown
 
-## 
+## Show from request for funding calculation
 Precondition:
 
   1. Follow the link https://www.audi.by/by/web/ru.html
