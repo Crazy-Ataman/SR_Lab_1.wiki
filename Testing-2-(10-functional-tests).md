@@ -130,28 +130,28 @@ Precondition:
 
 Steps to reproduce:
 
-  1.  
-  2.  
-  3.  
+  1.  Click on the inscription "Покупателям" at the top
+  2.  Choose the inscription "Финансирование"
+  3.  Choose the button "Запросить расчет"
 
-Actual Result:  are shown
+Actual Result: Request for funding calculation are shown
 
-Expected Result:  are shown
+Expected Result: Request for funding calculation are shown
 
-## 
+## Show registration for body repair of cars of the VAG group
 Precondition:
 
   1. Follow the link https://www.audi.by/by/web/ru.html
 
 Steps to reproduce:
 
-  1.  
-  2.  
-  3.  
+  1.  Click on the magnifying glass in the upper right side of the screen
+  2.  Write кузовной ремонт
+  3.  Choose the Запись на кузовной ремонт автомобилей группы VAG
 
-Actual Result:  are shown
+Actual Result: Registration for body repair of cars of the VAG group are shown
 
-Expected Result:  are shown
+Expected Result: Registration for body repair of cars of the VAG group are shown
 
 ## Data-Driven Testing
 Precondition:
