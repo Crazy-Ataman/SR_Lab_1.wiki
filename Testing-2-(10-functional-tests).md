@@ -153,16 +153,19 @@ Actual Result: Registration for body repair of cars of the VAG group are shown
 
 Expected Result: Registration for body repair of cars of the VAG group are shown
 
-## Data-Driven Testing
+## Data-Driven Testing for search
 Precondition:
 
   1. Follow the link https://www.audi.by/by/web/ru.html
 
 Steps to reproduce:
 
-  1.  
-  2.  
-  3.  
+  1.  Click on the magnifying glass in the upper right side of the screen
+  2.  Write
+   | First Header  | Second Header |
+   | ------------- | ------------- |
+   | Content Cell  | Content Cell  |
+   | Content Cell  | Content Cell  |
 
 Actual Result:  are shown
 
