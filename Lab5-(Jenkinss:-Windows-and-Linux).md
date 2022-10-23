@@ -54,9 +54,12 @@ ____
 ![image](https://user-images.githubusercontent.com/90153160/197395660-5f831af1-a627-4cfc-bda8-709348f44fdc.png)
 ![image](https://user-images.githubusercontent.com/90153160/197395675-fd9eb88c-d064-4802-9e80-252a6fb0c233.png)
 
+# Nightmare!
+Все тоже самое но запустить на линуксе.
 
+![image](https://user-images.githubusercontent.com/90153160/197408177-6c1dede9-7ce9-4faf-842d-a00a08c0da5d.png)
+![image](https://user-images.githubusercontent.com/90153160/197408164-ff14946b-01a3-478b-98bb-7bcb5997adbb.png)
 
-
- 
+Результаты что и раньше: все работает.
 
 
